@@ -1,0 +1,4 @@
+student details
+student name"h shNTHDURGA
+usn 456987123
+dept cse
